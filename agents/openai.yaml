@@ -1,0 +1,4 @@
+interface:
+  display_name: "蛔虫 Goal"
+  short_description: "把模糊需求编译成简报、Prompt、Goal 或风险澄清"
+  default_prompt: "Use $huichong-goal to turn my rough request into the safest useful contract."
